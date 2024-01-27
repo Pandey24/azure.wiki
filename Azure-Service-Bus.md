@@ -9,7 +9,7 @@ Go to the Azure Portal (https://portal.azure.com/).
 Click on "Create a resource," then select "Service Bus" from the Azure Marketplace.
 Fill in the required details to create a new Service Bus Namespace.
 
-Create a Queue:
+### Create a Queue:
 Inside your Service Bus Namespace, navigate to the "Queues" section.
 Click on "Add" to create a new Queue.
 Provide a name for your Queue and configure other settings as needed.
