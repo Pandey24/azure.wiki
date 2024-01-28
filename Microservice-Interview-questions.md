@@ -3,7 +3,10 @@ Microservices are a software architecture style where an application is divided 
 
 Reference: [microservices.io](https://microservices.io/)
 [ Microservices Interview Questions & Answers ](https://youtu.be/CbiO9khAOS4?si=EKlT3RV11t-sa9Gd)
+
 [ Microservices Interview Questions & Answers ](https://youtube.com/playlist?list=PLyHJZXNdCXsdvaw5eGW9kMnbll88B8kG2&si=fd0YG7ZeWqeBD2OM)
+
+[microservices-interview-questions-answer](https://www.dotnettricks.com/learn/microservices/microservices-interview-questions-answer)
 
 ### Microservices architecture design patterns: 
 The five main microservices architecture design patterns are: Decomposition, Integration, Database, Observability, Cross-cutting concern.
