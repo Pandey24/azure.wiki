@@ -8,6 +8,8 @@ Reference: [microservices.io](https://microservices.io/)
 
 [microservices-interview-questions-answer](https://www.dotnettricks.com/learn/microservices/microservices-interview-questions-answer)
 
+[Introduction to .NET Microservices (.NET 8)](https://www.youtube.com/watch?v=Nw4AZs1kLAs)
+
 ### Microservices architecture design patterns: 
 The five main microservices architecture design patterns are: Decomposition, Integration, Database, Observability, Cross-cutting concern.
 
